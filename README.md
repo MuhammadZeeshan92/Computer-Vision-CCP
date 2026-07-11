@@ -191,7 +191,7 @@ Intel Image Classification Dataset
 
 ## Final Panorama
 
-![Panorama](outputs/task2 & 3/final_panorama_feather.jpg)
+![Panorama](outputs/task2&3/final_panorama_feather.jpg)
 
 ---
 
@@ -280,8 +280,6 @@ Execute the notebooks in the following order:
 1. **Task1_Edge_Detection.ipynb**
 2. **Task2_SIFT_Matching_&_Task3_Panorama.ipynb**
 3. **Task4_Scene_Classification.ipynb**
-
-The trained **ResNet-18** model is included inside the `models/` directory and can be used directly for inference without retraining.
 
 ---
 
